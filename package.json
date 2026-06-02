@@ -1,0 +1,17 @@
+{
+  "name": "ikuuu-checkin-automation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "checkin": "node scripts/checkin.mjs",
+    "check-cookies": "node scripts/check-cookies.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16",
+    "playwright-core": "^1.49.1"
+  }
+}
